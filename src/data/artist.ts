@@ -115,8 +115,8 @@ export const highlights: Highlight[] = [
   {
     label: { es: 'DJ Support', en: 'DJ Support' },
     description: {
-      es: 'Inéditos descargados por Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha y Dana Vicii. Nikolina descargó tres tracks inéditos. «Beat Go» también sonó de la mano de Aiden, quien abrió con el track su ',
-      en: 'Unreleased tracks downloaded by Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha and Dana Vicii. Nikolina downloaded three unreleased tracks. “Beat Go” also opened Aiden’s ',
+      es: 'Inéditos descargados por Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii y Nikolina. «Beat Go» también sonó de la mano de Aiden, quien abrió con el track su ',
+      en: 'Unreleased tracks downloaded by Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii and Nikolina. “Beat Go” also opened Aiden’s ',
     },
     link: {
       url: 'https://youtu.be/i60w2f4NBQk',
