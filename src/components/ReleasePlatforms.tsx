@@ -18,7 +18,7 @@ export function ReleasePlatforms({ release, lang, preorder = false }: { release:
       if (release.preorder && link.platform === 'beatport') {
         const action = preorder
           ? (lang === 'es' ? 'Preordenar en Beatport' : 'Pre-order on Beatport')
-          : (lang === 'es' ? 'Ver en Beatport' : 'View on Beatport');
+          : (lang === 'es' ? 'Comprar en Beatport' : 'Buy on Beatport');
         return <a key={link.platform} className="button release-action" href={link.url}>{action}</a>;
       }
       const label = link.platform === 'proton'
