@@ -160,14 +160,6 @@
 {
   font:var(--mono)
 }
-.release-platforms .release-platform-badge
-{
-  padding:.1em .45em;
-  border:1px solid currentColor;
-  border-radius:.25rem;
-  font-size:.6875rem;
-  line-height:1.4
-}
 .gallery figure
 {
   margin:0

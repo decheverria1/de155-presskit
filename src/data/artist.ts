@@ -31,12 +31,12 @@ export const releases: Release[] = [
       {
         platform: 'beatport',
         url: 'https://www.beatport.com/track/check-this-out/31275058',
-        badge: { es: 'Exclusiva', en: 'Exclusive' },
+        description: { es: 'Exclusiva de Beatport', en: 'Beatport exclusive' },
       },
       {
         platform: 'soundcloud',
         url: 'https://on.soundcloud.com/79W4pU4Q3EU9dxJS72',
-        badge: { es: 'Premiere en SoundCloud', en: 'SoundCloud premiere' },
+        description: { es: 'Premiere en SoundCloud', en: 'SoundCloud premiere' },
       },
     ],
   },
