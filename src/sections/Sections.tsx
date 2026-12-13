@@ -23,7 +23,8 @@ function ReleaseCard({ item, lang, printMode }: { item: Release; lang: Language;
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   }).format(new Date(date))}</time>;
 
-  const preorder = Boolean(item.preorder && date && releaseCalendar.format(new Date()) < date);
+  const preorderUntil = item.preorderUntil ?? date;
+  const preorder = Boolean(item.preorder && preorderUntil && releaseCalendar.format(new Date()) < preorderUntil);
 
   return <article>
     <div className="release-card">

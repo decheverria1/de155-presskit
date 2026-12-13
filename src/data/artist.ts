@@ -20,14 +20,24 @@ export const releases: Release[] = [
     label: 'HardTool Vision Records',
     album: 'THE WORLD OF HARDTOOL VISION (VA)',
     year: 2026,
-    date: '2026-12-04',
+    date: '2026-12-18',
     cover: {
       src: 'media/releases/check-this-out.jpg',
       alt: { es: 'Portada de THE WORLD OF HARDTOOL VISION', en: 'THE WORLD OF HARDTOOL VISION cover artwork' },
     },
     preorder: true,
+    preorderUntil: '2026-12-04',
     platforms: [
-      { platform: 'beatport', url: 'https://www.beatport.com/track/check-this-out/31275058' },
+      {
+        platform: 'beatport',
+        url: 'https://www.beatport.com/track/check-this-out/31275058',
+        badge: { es: 'Exclusiva', en: 'Exclusive' },
+      },
+      {
+        platform: 'soundcloud',
+        url: 'https://on.soundcloud.com/79W4pU4Q3EU9dxJS72',
+        badge: { es: 'Premiere en SoundCloud', en: 'SoundCloud premiere' },
+      },
     ],
   },
   {
