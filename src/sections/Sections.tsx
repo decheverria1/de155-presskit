@@ -84,7 +84,7 @@ export function Sections({ lang, printMode = false }: { lang: Language; printMod
     </div>}
   </> : <Pending>{t.releaseTodo}</Pending>}</Section><Section id="highlights" number="03" title={t.highlights}>
     <dl className="trajectory-copy">
-      {highlights.map((item, index) => <div className="trajectory-item" key={index}><dt>{item.label[lang]}</dt><dd>{item.description[lang]}{item.link && <><a href={item.link.url} target="_blank" rel="noopener noreferrer">{item.link.label[lang]}</a>.</>}</dd></div>)}
+      {highlights.map((item, index) => <div className="trajectory-item" key={index}><dt>{item.label[lang]}</dt><dd>{item.description[lang]}{item.link && <><a href={item.link.url} target="_blank" rel="noopener noreferrer">{item.link.label[lang]}</a>{item.link.after?.[lang] ?? '.'}</>}</dd></div>)}
     </dl>
   </Section><Section id="sets" number="04" title={t.sets}>
     <div className="cards sets-selection">

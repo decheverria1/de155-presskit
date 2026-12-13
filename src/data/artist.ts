@@ -115,12 +115,16 @@ export const highlights: Highlight[] = [
   {
     label: { es: 'DJ Support', en: 'DJ Support' },
     description: {
-      es: 'Inéditos descargados por Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii y Nikolina. «Beat Go» también sonó de la mano de Aiden, quien abrió con el track su ',
-      en: 'Unreleased tracks downloaded by Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii and Nikolina. “Beat Go” also opened Aiden’s ',
+      es: 'La música de DE155 ha llegado a otros DJs tanto a través de sus inéditos como de sus lanzamientos. Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii y Nikolina han descargado sus producciones inéditas. Dos de sus lanzamientos también han sonado en pista: Aiden abrió su ',
+      en: 'DE155’s music has reached fellow DJs through both unreleased tracks and official releases. Vendex, Rudosa, Aiden, In Furcht, GNRØ, Buchecha, Dana Vicii and Nikolina have downloaded his unreleased productions. Two of his releases have also made it onto the dance floor: Aiden opened his ',
     },
     link: {
       url: 'https://youtu.be/i60w2f4NBQk',
       label: { es: 'set en Gotec Club', en: 'set at Gotec Club' },
+      after: {
+        es: ' con «Beat Go», y PET DUO pinchó «Keep It Pumping» durante el cuarto aniversario de Club Radikals.',
+        en: ' with “Beat Go,” and PET DUO played “Keep It Pumping” during Club Radikals’ fourth anniversary.',
+      },
     },
   },
   {
