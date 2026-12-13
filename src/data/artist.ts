@@ -108,8 +108,8 @@ export const highlights: Highlight[] = [
   {
     label: { es: 'Lanzamientos', en: 'Releases' },
     description: {
-      es: 'Lanzamientos continuos desde julio de 2026. Próximas entregas en Hardtool Vision en diciembre de 2026, con detalles por anunciar.',
-      en: 'Regular releases since July 2026. New music on Hardtool Vision is planned for December 2026, with details to be announced.',
+      es: 'Desde julio de 2026, DE155 ha publicado música en sellos chilenos e internacionales, con sencillos y aportes a compilaciones de varios artistas.',
+      en: 'Since July 2026, DE155 has released music on Chilean and international labels, including singles and tracks featured on various-artist compilations.',
     },
   },
   {
