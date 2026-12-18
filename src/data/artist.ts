@@ -25,19 +25,12 @@ export const releases: Release[] = [
       src: 'media/releases/check-this-out.jpg',
       alt: { es: 'Portada de THE WORLD OF HARDTOOL VISION', en: 'THE WORLD OF HARDTOOL VISION cover artwork' },
     },
-    preorder: true,
-    preorderUntil: '2026-12-04',
+    url: 'https://open.spotify.com/track/5jWjoOGokSm0LKgizq4o2y',
     platforms: [
-      {
-        platform: 'beatport',
-        url: 'https://www.beatport.com/track/check-this-out/31275058',
-        description: { es: 'Exclusiva de Beatport', en: 'Beatport exclusive' },
-      },
-      {
-        platform: 'soundcloud',
-        url: 'https://on.soundcloud.com/79W4pU4Q3EU9dxJS72',
-        description: { es: 'Premiere en SoundCloud', en: 'SoundCloud premiere' },
-      },
+      { platform: 'spotify', url: 'https://open.spotify.com/track/5jWjoOGokSm0LKgizq4o2y' },
+      { platform: 'soundcloud', url: 'https://on.soundcloud.com/79W4pU4Q3EU9dxJS72' },
+      { platform: 'beatport', url: 'https://www.beatport.com/track/check-this-out/31275058' },
+      { platform: 'appleMusic', url: 'https://music.apple.com/es/song/check-this-out/6832803554' },
     ],
   },
   {
