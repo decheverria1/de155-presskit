@@ -72,12 +72,12 @@ export const releases: Release[] = [
   {
     title: 'Beat Go',
     label: 'Crystal Cult',
-    album: 'Fragments Volumen I (VA)',
+    album: 'Fragments I (VA)',
     year: 2026,
     date: '2026-10-30',
     cover: {
       src: 'media/releases/beat-go.webp',
-      alt: { es: 'Portada de Fragments Volumen I (VA), que incluye Beat Go de DE155', en: 'Cover artwork for Fragments Volumen I (VA), featuring Beat Go by DE155' },
+      alt: { es: 'Portada de Fragments I (VA), que incluye Beat Go de DE155', en: 'Cover artwork for Fragments I (VA), featuring Beat Go by DE155' },
     },
     url: 'https://open.spotify.com/track/3EHJy4NHVCTVFIfbiYwGdi',
     platforms: [
